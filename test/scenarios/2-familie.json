@@ -1,0 +1,6 @@
+{
+  "name": "2-familie",
+  "question": "Ein Unternehmer bietet mir ein wirtschaftlich sehr attraktives Mandat an: Begleitung eines Unternehmenskaufs, Honorar voraussichtlich um die 40.000 Euro, und er hätte Folgegeschäft. Die entscheidende Vorbereitung mit ihm und den Banken liegt genau auf dem Wochenende, das ich meiner Familie seit einem halben Jahr fest zugesagt habe: der 80. Geburtstag meiner Mutter, alle reisen an. Er sagt, ohne mich persönlich an diesem Wochenende gehe es nicht. Soll ich das Mandat annehmen und das Familienwochenende absagen?",
+  "members": ["munger", "seneca", "leia", "vorsteherin"],
+  "timeoutMin": 30
+}

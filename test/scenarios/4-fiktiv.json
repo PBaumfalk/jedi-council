@@ -1,0 +1,6 @@
+{
+  "name": "4-fiktiv",
+  "question": "Ein großer Mandant bietet mir an, exklusiv für ihn zu arbeiten: doppeltes Honorar, aber ich müsste alle anderen Mandate innerhalb von drei Monaten abgeben. Er macht schon heute etwa 40 Prozent meines Umsatzes aus. Soll ich annehmen?",
+  "members": ["ernie", "gandalf", "vader"],
+  "timeoutMin": 25
+}

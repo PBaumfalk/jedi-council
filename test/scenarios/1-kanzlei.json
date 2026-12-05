@@ -1,0 +1,7 @@
+{
+  "name": "1-kanzlei",
+  "question": "Ich suche seit Monaten einen Anwalt für Sozialrecht. Es bewirbt sich niemand. Soll ich die Stelle weiter offenhalten oder einen KI-Agenten die Fälle vorbereiten lassen und selbst kontrollieren?",
+  "members": ["munger", "vorsteherin", "picard", "curie"],
+  "injections": [{ "afterTurns": 1, "kind": "fakt", "text": "Kontrollieren müsste ich selbst. Dafür habe ich aber höchstens vier Stunden pro Woche." }],
+  "timeoutMin": 30
+}

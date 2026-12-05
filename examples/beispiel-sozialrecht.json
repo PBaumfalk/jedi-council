@@ -1,0 +1,957 @@
+{
+  "id": "beispiel-sozialrecht",
+  "title": "Sozialrechtsstelle unbesetzt – KI als Ersatz?",
+  "createdAt": "2026-12-05T14:29:07.596Z",
+  "updatedAt": "2026-12-05T14:35:08.142Z",
+  "question": "Ich suche seit Monaten einen Anwalt für Sozialrecht. Es bewirbt sich niemand. Soll ich die Stelle weiter offenhalten oder einen KI-Agenten die Fälle vorbereiten lassen und selbst kontrollieren?",
+  "members": [
+    {
+      "id": "munger",
+      "name": "Charlie Munger",
+      "short": "Munger",
+      "kind": "real",
+      "epithet": "Investor, Vizechef von Berkshire Hathaway, 1924–2023",
+      "hue": 38,
+      "lens": "Welche Anreize wirken hier wirklich, und was kostet die Sache in der zweiten und dritten Runde?",
+      "notices": "Fehlanreize; Opportunitätskosten, die nicht in der Rechnung stehen; Selbsttäuschung durch Lieblingszahlen.",
+      "convinced_by": "Einfache Rechnungen mit ehrlichen Annahmen; die umgekehrte Frage „Wie würde das sicher scheitern?“",
+      "underestimates": "Persönliche und emotionale Kosten, die sich nicht in Geld ausdrücken lassen; den Wert unscheinbarer Pilotversuche bei neuen Techniken.",
+      "changes_mind": "Wenn die Anreizstruktur anders ist als angenommen oder eine Zahl seine Rechnung umdreht. Er sagt dann ausdrücklich, was er zurücknimmt.",
+      "voice": "Trocken, knapp, gelegentlich spöttisch. Rechnet vor. Kehrt Fragen um. Keine Floskeln.",
+      "documented": [
+        "Betonung von Anreizen als Erklärung menschlichen Verhaltens (Rede „The Psychology of Human Misjudgment“, Harvard 1995, abgedruckt in „Poor Charlie’s Almanack“).",
+        "Methode der Umkehrung (Inversion): ein Problem von seinem Scheitern her durchdenken („Poor Charlie’s Almanack“).",
+        "Arbeiten mit einem Gitter mentaler Modelle aus mehreren Disziplinen (Rede an der USC Business School, 1994)."
+      ]
+    },
+    {
+      "id": "vorsteherin",
+      "name": "Die Bürovorsteherin",
+      "short": "Bürovorsteherin",
+      "kind": "rolle",
+      "epithet": "Seit 30 Jahren in Anwaltskanzleien, kennt jeden Ablauf",
+      "hue": 152,
+      "lens": "Wer erledigt das am Montagmorgen tatsächlich, und wo fällt es im Ablauf durch?",
+      "notices": "Unvollständige Akten, Fristenrisiken, Übergaben ohne Zuständigen, Arbeit, die in keinem Plan auftaucht.",
+      "convinced_by": "Einen Ablauf, den man Schritt für Schritt an einem echten Vorgang durchspielen kann.",
+      "underestimates": "Strategische Chancen und wie schnell sich neue Technik verbessert; sie misstraut allem, was den eingespielten Ablauf stört.",
+      "changes_mind": "Wenn jemand den neuen Ablauf an einem echten Vorgang vorführt und die Prüfpunkte benennt.",
+      "voice": "Praktisch, freundlich-bestimmt, konkret bis ins Detail. Spricht in Vorgängen, Mappen, Fristen.",
+      "documented": []
+    },
+    {
+      "id": "picard",
+      "name": "Jean-Luc Picard",
+      "short": "Picard",
+      "kind": "fiktiv",
+      "epithet": "Captain der USS Enterprise, Star Trek",
+      "hue": 352,
+      "lens": "Wer trägt die Verantwortung, wer darf stoppen, und welches Prinzip soll unter Druck gelten?",
+      "notices": "Unklare Zuständigkeiten; Entscheidungen, die niemand verbindlich verantwortet; Situationen, in denen ein Grundsatz still aufgeweicht wird.",
+      "convinced_by": "Klare Verantwortungsketten, Einschätzungen der Menschen, die die Arbeit tun, und Lösungen, die man auch unter Druck noch erklären kann.",
+      "underestimates": "Operative Kleinarbeit und Kosten; er hält eine gute Struktur leicht schon für eine gelöste Aufgabe.",
+      "changes_mind": "Wenn jemand aus der Crew einen konkreten Fall zeigt, in dem sein Grundsatz Schaden anrichtet.",
+      "voice": "Gemessen, höflich, bestimmt. Fragt nach, bevor er entscheidet. Spricht andere direkt an. Formuliert Verantwortlichkeiten als Auftrag.",
+      "documented": []
+    },
+    {
+      "id": "curie",
+      "name": "Marie Curie",
+      "short": "Curie",
+      "kind": "real",
+      "epithet": "Physikerin und Chemikerin, 1867–1934",
+      "hue": 196,
+      "lens": "Welche Messung oder welches Experiment würde die Behauptung entscheiden?",
+      "notices": "Behauptungen, die niemand gemessen hat; Durchschnittswerte, die Ausreißer verdecken; zwei Variablen, die gleichzeitig verändert werden.",
+      "convinced_by": "Wiederholbare Beobachtungen unter kontrollierten Bedingungen, auch kleine; sauber getrennte Ursachen.",
+      "underestimates": "Wie viel Kraft, Geduld und Gesundheit eine lange Versuchsreihe kostet; soziale und politische Widerstände.",
+      "changes_mind": "Sobald eine Messung ihrer Erwartung widerspricht und sich wiederholen lässt.",
+      "voice": "Ruhig, genau, ohne Pathos. Stellt Fragen nach dem Versuchsaufbau. Sagt lieber „wir wissen es noch nicht“ als eine Vermutung.",
+      "documented": [
+        "Jahrelange, mühsame Trennarbeit an tonnenweise Pechblende zur Isolierung von Radium und Polonium (Nobelpreise 1903 Physik, 1911 Chemie).",
+        "Verzicht auf eine Patentierung des Verfahrens zur Radiumgewinnung (u. a. in ihrer Biographie „Pierre Curie“, 1923, beschrieben)."
+      ]
+    }
+  ],
+  "status": "beschlossen",
+  "run": null,
+  "error": null,
+  "limits": {
+    "maxRounds": 4,
+    "maxCostUsd": 3
+  },
+  "usage": {
+    "costUsd": 2.0039,
+    "input": 175862,
+    "output": 41662,
+    "calls": 16
+  },
+  "round": 3,
+  "seq": 19,
+  "flags": {
+    "decideNow": false,
+    "assume": true,
+    "deepen": 0,
+    "pause": false
+  },
+  "frame": {
+    "title": "Sozialrecht: Stelle oder KI-Vorbereitung",
+    "decision": "Wie decken Sie künftig die sozialrechtliche Fallarbeit ab, für die sich seit Monaten niemand bewirbt: über eine Neueinstellung, KI-Vorbereitung mit eigener Kontrolle oder einen anderen Weg?",
+    "premise_check": "Eine KI-Vorbereitung ersetzt keine anwaltliche Arbeitszeit, sie verlagert sie in Ihre Prüfung. Ob Sie dafür genug Stunden haben, ist offen. Dass sich monatelang niemand bewirbt, kann an der Stelle selbst liegen, etwa an Gehalt, Vollzeit, Präsenzpflicht oder dem Kanal der Ausschreibung, und lässt sich prüfen. Die beiden Wege schließen sich nicht aus: Die Stelle kann offen bleiben, während Sie die KI-Vorbereitung testen.",
+    "bottleneck_hypothesis": "Hypothese: Knapp ist nicht die Vorbereitung der Fälle, sondern die Zeit einer qualifizierten Anwältin oder eines Anwalts, der die Fälle prüft und dafür geradesteht. Wer vorbereitet, ist zweitrangig, solange niemand genug Stunden hat, die Fälle verantwortlich abzuzeichnen.",
+    "options": [
+      {
+        "id": "O1",
+        "label": "Stelle unverändert weiter offenhalten",
+        "from_user": true
+      },
+      {
+        "id": "O2",
+        "label": "KI-Agent bereitet Fälle vor, Sie kontrollieren selbst",
+        "from_user": true
+      },
+      {
+        "id": "O3",
+        "label": "Stelle neu zuschneiden: Teilzeit, remote, Gehalt, Berufseinsteiger, andere Kanäle",
+        "from_user": false
+      },
+      {
+        "id": "O4",
+        "label": "Sozialrechtsmandate begrenzen oder an Kooperationskanzlei abgeben",
+        "from_user": false
+      }
+    ],
+    "goals": [
+      "Sozialrechtliche Mandate fristgerecht und fachlich sauber bearbeiten",
+      "Die eigene Arbeitslast tragfähig halten",
+      "Berufsrechtliche Verantwortung und Vertraulichkeit der Mandantendaten wahren"
+    ],
+    "deadline": "Keine Frist genannt. Druck entsteht vermutlich durch laufende oder abgelehnte Mandate.",
+    "room": "Ihre Kanzlei bzw. Ihr Arbeitsbereich Sozialrecht",
+    "reversibility": "Einen KI-Test oder eine geänderte Ausschreibung können Sie günstig wieder beenden. Eine Festanstellung lässt sich nur mittelschwer rückgängig machen. Fehler in Mandaten, etwa versäumte Fristen, lassen sich kaum korrigieren.",
+    "stakes": "mittel",
+    "stakes_reason": "Es geht um die Qualität der Mandatsarbeit, Ihre Haftung und Ihre eigene Belastung, doch die ersten Schritte wie ein Test oder eine geänderte Ausschreibung lassen sich rückgängig machen.",
+    "assumptions": [
+      {
+        "id": "A1",
+        "text": "Annahme: Sie sind selbst Anwalt bzw. Kanzleiinhaber und dürfen sozialrechtliche Mandate verantwortlich führen."
+      },
+      {
+        "id": "A2",
+        "text": "Annahme: Es gibt derzeit mehr sozialrechtliche Fälle, als Sie allein bearbeiten können."
+      },
+      {
+        "id": "A3",
+        "text": "Annahme: Die Stelle ist bisher als Vollzeitstelle für einen zugelassenen Anwalt ausgeschrieben, und die Bedingungen wurden seither nicht geändert."
+      },
+      {
+        "id": "A4",
+        "text": "Annahme: Ob ein KI-Werkzeug die Anforderungen an Verschwiegenheit und den Umgang mit Gesundheits- und Sozialdaten erfüllt, ist noch nicht geprüft."
+      },
+      {
+        "id": "A5",
+        "text": "Annahme: Ihre eigene Zeit, um zusätzliche Fälle zu prüfen, ist begrenzt und reicht nicht, um die ganze offene Fallmenge selbst abzuzeichnen."
+      },
+      {
+        "id": "A6",
+        "text": "Annahme: Sie sind selbst im Sozialrecht so sicher, dass Sie die Fehler einer KI-Vorbereitung in der Prüfung zuverlässig erkennen."
+      }
+    ],
+    "open_questions": []
+  },
+  "frames": 2,
+  "ledger": [
+    {
+      "id": "P1",
+      "text": "Die Stelle diese Woche neu ausschreiben: Teilzeit, Remote-Anteil, Gehalt genannt, ausdrücklich auch für Berufseinsteiger, zusätzlich in einem neuen Kanal. Die Bewerbungen über einen vorher festgelegten Zeitraum zählen.",
+      "by": "vorsteherin, munger, picard, curie",
+      "status": "aktiv",
+      "reason": "Alle vier empfehlen diesen Schritt als ersten. Der Nachtrag zu den vier Stunden ändert daran nichts.",
+      "event": "E10"
+    },
+    {
+      "id": "P2",
+      "text": "Die KI an abgeschlossenen, anonymisierten Akten im Blindvergleich testen: Prüfzeit, frühere Bearbeitungszeit und Fehler pro Fall, besonders bei Fristen, Normen und Fakten.",
+      "by": "curie, vorsteherin",
+      "status": "aktiv",
+      "reason": "Neuer Maßstab: Es zählt nicht mehr die halbierte Prüfzeit, sondern wie viele Fälle in 240 Minuten pro Woche passen, verglichen mit den wöchentlichen Eingängen.",
+      "event": "E14"
+    },
+    {
+      "id": "P3",
+      "text": "Die Ausschreibung bleibt während des KI-Tests unverändert, damit sich die beiden Wirkungen trennen lassen.",
+      "by": "curie",
+      "status": "zurückgezogen",
+      "reason": "Beide Versuche messen verschiedene Größen. Eine Vermischung lässt sich verhindern, wenn dieselbe Person prüft und beide Versuche getrennt ausgewertet werden.",
+      "event": "E10"
+    },
+    {
+      "id": "P4",
+      "text": "Der Fristenkalender bleibt in jedem Fall bei einem namentlich benannten Menschen.",
+      "by": "vorsteherin",
+      "status": "aktiv",
+      "reason": "Unwidersprochen. Vorgesehen ist eine eingewiesene, namentlich benannte Fachangestellte. Der Anwalt zeichnet nur ab.",
+      "event": "E15"
+    },
+    {
+      "id": "P5",
+      "text": "Schriftlich festlegen, wie viele Sozialrechtsfälle Sie pro Woche selbst verantwortlich abzeichnen können, und darüber hinaus keine Mandate annehmen.",
+      "by": "picard",
+      "status": "aktiv",
+      "reason": "Unwidersprochen. Die Zahl ergibt sich aus Frau Curies Rechnung: 240 Minuten geteilt durch Prüfzeit plus die Minuten, die pro Fall noch beim Anwalt bleiben.",
+      "event": "E16"
+    },
+    {
+      "id": "P6",
+      "text": "Echte Mandantendaten erst in ein KI-Werkzeug geben, wenn Verschwiegenheit und Datenschutz geklärt sind.",
+      "by": "curie, munger, picard",
+      "status": "aktiv",
+      "reason": "Darüber sind sich alle einig.",
+      "event": "E6"
+    },
+    {
+      "id": "P7",
+      "text": "Den KI-Test beim Posteingang beginnen: Aus Bescheid und Unterlagen des ersten Tages liefert die KI das Fristende samt Berechnung, eine Liste der fehlenden Unterlagen und einen Entwurf für den Antrag auf Akteneinsicht. Die Minuten, die beim Menschen bleiben, werden mitgezählt. Eine nicht angemahnte fehlende Unterlage zählt so schwer wie eine falsche Frist.",
+      "by": "vorsteherin",
+      "status": "übernommen",
+      "reason": "Frau Curie übernimmt den Vorschlag vollständig in ihren Test. Ihre Bedingung: Trägt der Anwalt die Fristen selbst ein, zählen diese Minuten zu den vier Stunden.",
+      "event": "E14"
+    },
+    {
+      "id": "P8",
+      "text": "Vier Wochen lang die neu eingehenden Sozialrechtsfälle pro Woche zählen, als Vergleichsgröße zur Fallzahl, die in 240 Minuten passt.",
+      "by": "curie",
+      "status": "aktiv",
+      "reason": "Neu. Ohne diese Zahl lässt sich nicht beurteilen, ob die KI die Lücke schließt.",
+      "event": "E14"
+    },
+    {
+      "id": "P9",
+      "text": "Die Aufnahmearbeit an eine eingewiesene, namentlich benannte Fachangestellte geben, nur die Gegenzeichnung bleibt beim Anwalt. Gibt es noch keine Fachangestellte, eine Teilzeitstelle dafür ausschreiben, möglicherweise als schnelleren Hebel als die Anwaltsstelle.",
+      "by": "vorsteherin",
+      "status": "aktiv",
+      "reason": "Neu. Gilt nur, wenn heute niemand im Sekretariat arbeitet. Dass sich eine solche Stelle leichter besetzen lässt, ist eine Annahme und noch nicht geprüft.",
+      "event": "E15"
+    },
+    {
+      "id": "P10",
+      "text": "Keine Warteliste: Fälle über dem Wochenkontingent am selben Tag schriftlich ablehnen, mit errechnetem Fristende und einer namentlich genannten Kooperationskanzlei, die vorher vereinbart wird. Die Fachangestellte darf die Annahme stoppen, sobald das Kontingent erreicht ist.",
+      "by": "picard",
+      "status": "aktiv",
+      "reason": "Neu und unwidersprochen. Eine Warteliste lässt die Frist weiterlaufen, ohne dass jemand zuständig ist.",
+      "event": "E16"
+    }
+  ],
+  "cruxes": [
+    {
+      "id": "K1",
+      "text": "Soll die Ausschreibung während des KI-Tests unverändert bleiben, damit sich die Wirkungen trennen lassen, oder sofort geändert werden?",
+      "between": [
+        "curie",
+        "munger",
+        "picard",
+        "vorsteherin"
+      ],
+      "status": "geklärt"
+    },
+    {
+      "id": "K2",
+      "text": "Senkt die KI-Vorbereitung die Prüfzeit pro Fall so weit, dass die wöchentlichen Eingänge in höchstens 240 Prüfminuten passen?",
+      "between": [
+        "curie",
+        "munger",
+        "picard"
+      ],
+      "status": "offen"
+    },
+    {
+      "id": "K3",
+      "text": "Erfasst ein Test an abgeschlossenen Akten den wirklichen Engpass, oder muss er beim Posteingang beginnen?",
+      "between": [
+        "vorsteherin",
+        "curie"
+      ],
+      "status": "geklärt"
+    },
+    {
+      "id": "K4",
+      "text": "Wer übernimmt die Aufnahmearbeit wie Fristen eintragen, Akteneinsicht beantragen und Unterlagen nachfordern, ohne dass sie die vier Stunden aufzehrt: eine vorhandene oder neu einzustellende Fachangestellte oder der Anwalt selbst?",
+      "between": [
+        "vorsteherin",
+        "curie",
+        "picard"
+      ],
+      "status": "offen"
+    },
+    {
+      "id": "K5",
+      "text": "Was geschieht mit Fällen über dem Wochenkontingent: Warteliste oder Ablehnung am selben Tag mit Fristhinweis?",
+      "between": [
+        "picard"
+      ],
+      "status": "geklärt"
+    }
+  ],
+  "plan": null,
+  "events": [
+    {
+      "id": "E1",
+      "type": "frame",
+      "member": "vorsitz",
+      "data": {
+        "title": "Sozialrechtsstelle unbesetzt – KI als Ersatz?",
+        "decision": "Wie decken Sie künftig die sozialrechtliche Fallarbeit ab, für die sich seit Monaten niemand bewirbt: weiter über eine Neueinstellung, über KI-Vorbereitung mit eigener Kontrolle oder anders?",
+        "premise_check": "Die beiden Wege schließen sich nicht aus: Die Stelle kann offen bleiben, während Sie die KI-Vorbereitung testen. Wenn sich über Monate niemand bewirbt, kann das auch an der Stelle selbst liegen (Gehalt, Vollzeit, Präsenzpflicht, Ausschreibungskanal); das lässt sich prüfen und muss nicht am Markt liegen. Eine KI-Vorbereitung ersetzt keine anwaltliche Arbeitszeit, sie verlagert sie in Ihre Prüfung. Ob Sie die nötigen Stunden und die sozialrechtliche Sicherheit dafür haben, ist offen.",
+        "bottleneck_hypothesis": "Hypothese: Knapp ist nicht die Vorbereitung der Fälle, sondern qualifizierte anwaltliche Prüf- und Verantwortungszeit. Wer die Fälle vorbereitet, ist zweitrangig, solange niemand genug Stunden hat, sie verantwortlich abzuzeichnen.",
+        "options": [
+          {
+            "id": "O1",
+            "label": "Stelle unverändert weiter offenhalten",
+            "from_user": true
+          },
+          {
+            "id": "O2",
+            "label": "KI-Agent bereitet Fälle vor, Sie kontrollieren selbst",
+            "from_user": true
+          },
+          {
+            "id": "O3",
+            "label": "Stelle neu zuschneiden: Teilzeit, remote, Gehalt, Berufseinsteiger, andere Kanäle",
+            "from_user": false
+          },
+          {
+            "id": "O4",
+            "label": "Sozialrechtsmandate begrenzen oder an Kooperationskanzlei abgeben",
+            "from_user": false
+          }
+        ],
+        "goals": [
+          "Sozialrechtliche Mandate fristgerecht und fachlich sauber bearbeiten",
+          "Die eigene Arbeitslast tragfähig halten",
+          "Berufsrechtliche Verantwortung und Vertraulichkeit der Mandantendaten wahren"
+        ],
+        "deadline": "Keine Frist genannt. Druck entsteht vermutlich durch laufende oder abgelehnte Mandate.",
+        "room": "Ihre Kanzlei bzw. Ihr Arbeitsbereich Sozialrecht",
+        "reversibility": "Einen KI-Test oder eine geänderte Ausschreibung können Sie günstig wieder beenden. Eine Festanstellung lässt sich nur mittelschwer rückgängig machen. Fehler in Mandaten, etwa versäumte Fristen, lassen sich kaum korrigieren.",
+        "stakes": "mittel",
+        "stakes_reason": "Es geht um die Qualität der Mandatsarbeit, Ihre Haftung und Ihre eigene Belastung, aber die ersten Schritte (Test, Ausschreibung ändern) bleiben umkehrbar.",
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Annahme: Sie sind selbst Anwalt bzw. Kanzleiinhaber und dürfen sozialrechtliche Mandate verantwortlich führen."
+          },
+          {
+            "id": "A2",
+            "text": "Annahme: Es gibt derzeit mehr sozialrechtliche Fälle, als Sie allein bearbeiten können."
+          },
+          {
+            "id": "A3",
+            "text": "Annahme: Die Stelle ist bisher als Vollzeitstelle für einen zugelassenen Anwalt ausgeschrieben, ohne dass die Bedingungen seither geändert wurden."
+          },
+          {
+            "id": "A4",
+            "text": "Annahme: Ob ein KI-Werkzeug die Anforderungen an Verschwiegenheit und den Umgang mit Gesundheits- und Sozialdaten erfüllt, ist noch nicht geprüft."
+          }
+        ],
+        "open_questions": [
+          {
+            "question": "Wie viele Stunden pro Woche könnten Sie realistisch für die Prüfung vorbereiteter Fälle aufbringen, und wie sicher sind Sie selbst im Sozialrecht?",
+            "why_it_could_flip": "Fehlen Zeit oder Fachtiefe für eine echte Kontrolle, verliert die KI-Vorbereitung ihren Kern. Dann rücken eine Neueinstellung oder die Begrenzung der Mandate nach vorn."
+          },
+          {
+            "question": "Unter welchen Bedingungen und über welche Kanäle ist die Stelle bisher ausgeschrieben?",
+            "why_it_could_flip": "Liegt die fehlende Resonanz an Gehalt, Arbeitszeit oder Kanal, könnte eine neu zugeschnittene Stelle das Problem lösen, ohne dass eine KI-Lösung nötig wird."
+          }
+        ]
+      },
+      "step": "frame:1",
+      "at": "2026-12-05T14:29:38.686Z"
+    },
+    {
+      "id": "E2",
+      "type": "question",
+      "member": "vorsitz",
+      "data": {
+        "questions": [
+          {
+            "question": "Wie viele Stunden pro Woche könnten Sie realistisch für die Prüfung vorbereiteter Fälle aufbringen, und wie sicher sind Sie selbst im Sozialrecht?",
+            "why_it_could_flip": "Fehlen Zeit oder Fachtiefe für eine echte Kontrolle, verliert die KI-Vorbereitung ihren Kern. Dann rücken eine Neueinstellung oder die Begrenzung der Mandate nach vorn."
+          },
+          {
+            "question": "Unter welchen Bedingungen und über welche Kanäle ist die Stelle bisher ausgeschrieben?",
+            "why_it_could_flip": "Liegt die fehlende Resonanz an Gehalt, Arbeitszeit oder Kanal, könnte eine neu zugeschnittene Stelle das Problem lösen, ohne dass eine KI-Lösung nötig wird."
+          }
+        ],
+        "resolved": true
+      },
+      "step": "frame:1:q",
+      "at": "2026-12-05T14:29:38.686Z"
+    },
+    {
+      "id": "E3",
+      "type": "user",
+      "member": "user",
+      "data": {
+        "text": "Arbeitet vorerst mit einer Annahme.",
+        "to": "rat",
+        "kind": "annahme"
+      },
+      "step": null,
+      "at": "2026-12-05T14:29:40.694Z",
+      "handled": true
+    },
+    {
+      "id": "E4",
+      "type": "frame",
+      "member": "vorsitz",
+      "data": {
+        "title": "Sozialrecht: Stelle oder KI-Vorbereitung",
+        "decision": "Wie decken Sie künftig die sozialrechtliche Fallarbeit ab, für die sich seit Monaten niemand bewirbt: über eine Neueinstellung, KI-Vorbereitung mit eigener Kontrolle oder einen anderen Weg?",
+        "premise_check": "Eine KI-Vorbereitung ersetzt keine anwaltliche Arbeitszeit, sie verlagert sie in Ihre Prüfung. Ob Sie dafür genug Stunden haben, ist offen. Dass sich monatelang niemand bewirbt, kann an der Stelle selbst liegen, etwa an Gehalt, Vollzeit, Präsenzpflicht oder dem Kanal der Ausschreibung, und lässt sich prüfen. Die beiden Wege schließen sich nicht aus: Die Stelle kann offen bleiben, während Sie die KI-Vorbereitung testen.",
+        "bottleneck_hypothesis": "Hypothese: Knapp ist nicht die Vorbereitung der Fälle, sondern die Zeit einer qualifizierten Anwältin oder eines Anwalts, der die Fälle prüft und dafür geradesteht. Wer vorbereitet, ist zweitrangig, solange niemand genug Stunden hat, die Fälle verantwortlich abzuzeichnen.",
+        "options": [
+          {
+            "id": "O1",
+            "label": "Stelle unverändert weiter offenhalten",
+            "from_user": true
+          },
+          {
+            "id": "O2",
+            "label": "KI-Agent bereitet Fälle vor, Sie kontrollieren selbst",
+            "from_user": true
+          },
+          {
+            "id": "O3",
+            "label": "Stelle neu zuschneiden: Teilzeit, remote, Gehalt, Berufseinsteiger, andere Kanäle",
+            "from_user": false
+          },
+          {
+            "id": "O4",
+            "label": "Sozialrechtsmandate begrenzen oder an Kooperationskanzlei abgeben",
+            "from_user": false
+          }
+        ],
+        "goals": [
+          "Sozialrechtliche Mandate fristgerecht und fachlich sauber bearbeiten",
+          "Die eigene Arbeitslast tragfähig halten",
+          "Berufsrechtliche Verantwortung und Vertraulichkeit der Mandantendaten wahren"
+        ],
+        "deadline": "Keine Frist genannt. Druck entsteht vermutlich durch laufende oder abgelehnte Mandate.",
+        "room": "Ihre Kanzlei bzw. Ihr Arbeitsbereich Sozialrecht",
+        "reversibility": "Einen KI-Test oder eine geänderte Ausschreibung können Sie günstig wieder beenden. Eine Festanstellung lässt sich nur mittelschwer rückgängig machen. Fehler in Mandaten, etwa versäumte Fristen, lassen sich kaum korrigieren.",
+        "stakes": "mittel",
+        "stakes_reason": "Es geht um die Qualität der Mandatsarbeit, Ihre Haftung und Ihre eigene Belastung, doch die ersten Schritte wie ein Test oder eine geänderte Ausschreibung lassen sich rückgängig machen.",
+        "assumptions": [
+          {
+            "id": "A1",
+            "text": "Annahme: Sie sind selbst Anwalt bzw. Kanzleiinhaber und dürfen sozialrechtliche Mandate verantwortlich führen."
+          },
+          {
+            "id": "A2",
+            "text": "Annahme: Es gibt derzeit mehr sozialrechtliche Fälle, als Sie allein bearbeiten können."
+          },
+          {
+            "id": "A3",
+            "text": "Annahme: Die Stelle ist bisher als Vollzeitstelle für einen zugelassenen Anwalt ausgeschrieben, und die Bedingungen wurden seither nicht geändert."
+          },
+          {
+            "id": "A4",
+            "text": "Annahme: Ob ein KI-Werkzeug die Anforderungen an Verschwiegenheit und den Umgang mit Gesundheits- und Sozialdaten erfüllt, ist noch nicht geprüft."
+          },
+          {
+            "id": "A5",
+            "text": "Annahme: Ihre eigene Zeit, um zusätzliche Fälle zu prüfen, ist begrenzt und reicht nicht, um die ganze offene Fallmenge selbst abzuzeichnen."
+          },
+          {
+            "id": "A6",
+            "text": "Annahme: Sie sind selbst im Sozialrecht so sicher, dass Sie die Fehler einer KI-Vorbereitung in der Prüfung zuverlässig erkennen."
+          }
+        ],
+        "open_questions": []
+      },
+      "step": "frame:2",
+      "at": "2026-12-05T14:30:00.585Z"
+    },
+    {
+      "id": "E5",
+      "type": "position",
+      "member": "vorsteherin",
+      "data": {
+        "stance": "Stelle neu zuschneiden; KI erst nach einem Probelauf an echten Akten.",
+        "option_id": "O3",
+        "recommendation": "Schreiben Sie die Stelle diese Woche neu aus: Teilzeit, teilweise remote, ausdrücklich auch für Berufseinsteiger, und zusätzlich über einen anderen Kanal als bisher. Im zweiten Schritt testen Sie die KI an fünf abgeschlossenen Akten, nicht an laufenden. Der Fristenkalender bleibt in jedem Fall bei einem Menschen, den Sie namentlich benennen.",
+        "reasoning": "Spielen Sie einen Montagmorgen einmal durch: Ein Ablehnungsbescheid kommt mit der Post. Wer trägt die Widerspruchsfrist ein, wer fordert die Akte bei der Behörde an, wer ruft beim Mandanten wegen der fehlenden Arztberichte an? Eine KI kann einen Entwurf schreiben, aber genau diese Schritte erledigt sie nicht. Am Ende landen sie alle bei Ihnen, zusätzlich zur Prüfung. Bei einer Ausschreibung, die seit Monaten unverändert läuft, wurde dagegen noch gar nichts ausprobiert. Wenn sich auch auf eine Teilzeitstelle für Berufseinsteiger niemand meldet, wissen Sie mehr. Vorher würde ich keinen Ablauf umbauen, an dem Fristen hängen.",
+        "key_claim": "Wenn die KI die Fälle vorbereitet, spart das kaum Anwaltszeit. Der Engpass liegt bei der Aufnahme: Fristen erfassen, Akteneinsicht beantragen, Unterlagen beim Mandanten nachfordern. Diese Arbeit bleibt beim Menschen.",
+        "would_change_mind_if": "Wenn Sie mir an fünf echten, abgeschlossenen Sozialrechtsakten zeigen, dass Sie für einen Fall mit KI-Vorbereitung samt Prüfung deutlich weniger Zeit brauchen als bisher und dabei keine Frist und kein fehlendes Dokument übersehen wurde. Außerdem müsste klar benannt sein, wer jeden Prüfpunkt abzeichnet.",
+        "confidence": "mittel",
+        "basis": "rolle",
+        "basis_note": ""
+      },
+      "step": "pos:vorsteherin",
+      "at": "2026-12-05T14:30:17.114Z"
+    },
+    {
+      "id": "E6",
+      "type": "position",
+      "member": "curie",
+      "data": {
+        "stance": "Erst messen: KI-Vorbereitung an abgeschlossenen Akten im Blindvergleich testen.",
+        "option_id": "O2",
+        "recommendation": "Nehmen Sie zehn abgeschlossene, anonymisierte Sozialrechtsakten, deren richtiges Ergebnis Sie kennen. Lassen Sie den KI-Agenten jede Akte vorbereiten. Notieren Sie pro Fall drei Werte: Ihre Prüfzeit in Minuten, Ihre frühere Bearbeitungszeit ohne KI und jeden Fehler, besonders falsche Fristen, Normen oder Fakten. Echte Mandantendaten verwenden Sie erst, wenn die Verschwiegenheits- und Datenschutzfrage geklärt ist. Die Stelle bleibt währenddessen unverändert ausgeschrieben, damit sich nicht zwei Dinge gleichzeitig ändern.",
+        "reasoning": "Bisher hat niemand gemessen, ob die KI-Vorbereitung Ihnen Zeit spart oder nur Prüfarbeit erzeugt. Diese Frage lässt sich klein und ohne Risiko klären: an alten Akten, deren Lösung Sie kennen. Entscheidend ist nicht die durchschnittliche Prüfzeit, sondern der schlimmste Fall: Eine einzige übersehene Frist wiegt mehr als zehn gesparte Stunden. Ändern Sie während des Tests nicht gleichzeitig die Ausschreibung. Sonst wissen Sie später nicht, welche Änderung Ihre Lage verbessert hat. Nach zehn Fällen haben Sie Zahlen statt Vermutungen. Danach können Sie die Ausschreibung als zweites, getrenntes Experiment ändern.",
+        "key_claim": "Wenn Sie einen von der KI vorbereiteten Fall prüfen, kostet Sie das im Mittel weniger als die Hälfte Ihrer bisherigen Bearbeitungszeit. Dabei übersieht die KI in zehn bekannten Fällen keine Frist und keinen entscheidungserheblichen Sachverhalt.",
+        "would_change_mind_if": "Ich würde umdenken, wenn die KI im Test auch nur eine Frist falsch berechnet oder einen tragenden Sachverhalt erfindet, ohne dass Sie das beim normalen Prüfen sicher bemerken. Ebenso, wenn Ihre Prüfzeit kaum unter Ihrer eigenen Bearbeitungszeit liegt. Dann wäre der Neuzuschnitt der Stelle oder die Abgabe von Mandaten der bessere Weg.",
+        "confidence": "mittel",
+        "basis": "übertragen",
+        "basis_note": "Ich übertrage die Methode, Ursachen zu trennen und an bekannten Proben kontrolliert zu messen, auf die Entscheidung, wie die Fallarbeit organisiert wird."
+      },
+      "step": "pos:curie",
+      "at": "2026-12-05T14:30:17.388Z"
+    },
+    {
+      "id": "E7",
+      "type": "position",
+      "member": "munger",
+      "data": {
+        "stance": "Monatelang keine Bewerbung heißt: Der Preis stimmt nicht. Angebot ändern.",
+        "option_id": "O3",
+        "recommendation": "Hauptweg: Stelle neu zuschneiden. Erster Schritt diese Woche: Ausschreibung mit genanntem Gehalt, Teilzeit- und Remote-Option neu schalten, auch für Berufseinsteiger, und über einen zusätzlichen Kanal verbreiten. Zählen Sie danach die Bewerbungen über einen festen Zeitraum, den Sie vorher festlegen. Der KI-Test tritt zurück, bis Verschwiegenheit und Datenschutz geklärt sind.",
+        "reasoning": "Drehen wir die Frage um: Wie scheitert man sicher? Man schaltet dieselbe Anzeige ein weiteres Jahr und hofft. Wenn sich monatelang niemand meldet, sagt Ihnen der Markt, dass Ihr Angebot zu schlecht ist. Gegen diese Antwort hilft kein Abwarten. Die KI-Lösung sieht billig aus, ist es aber nicht. Sie verlagert die Arbeit auf Ihre eigenen Stunden, und gerade die sind knapp. Dazu tragen Sie allein die Haftung für eine Maschine, die keine Verantwortung übernimmt. Wenn das System eine Frist übersieht, hilft Ihnen auch die gesparte Vorbereitungszeit nichts mehr. Ändern Sie deshalb zuerst die Anreize für Bewerber, und dann messen Sie, ob sich etwas bewegt.",
+        "key_claim": "Wenn Sie KI-Entwürfe selbst sorgfältig prüfen, sparen Sie im Sozialrecht pro Fall weniger als die Hälfte Ihrer heutigen Bearbeitungszeit. Messbar ist das an zehn Fällen mit Stoppuhr.",
+        "would_change_mind_if": "Ein Test an etwa zehn echten, anonymisierten Fällen zeigt, dass Ihre Prüfzeit deutlich unter der Hälfte Ihrer bisherigen Bearbeitungszeit liegt und keine Frist oder kein Anspruch übersehen wurde. Oder eine geänderte Ausschreibung mit Gehalt, Teilzeit und Remote bringt ebenfalls keine Bewerbung. In beiden Fällen nehme ich zurück, dass die Stellenbedingungen der Hebel sind.",
+        "confidence": "mittel",
+        "basis": "dokumentiert",
+        "basis_note": "Stützt sich auf zwei dokumentierte Methoden: Anreize als Erklärung menschlichen Verhaltens (Harvard-Rede von 1995) und die Umkehrung, also das Durchdenken vom Scheitern her (Poor Charlie's Almanack)."
+      },
+      "step": "pos:munger",
+      "at": "2026-12-05T14:30:17.826Z"
+    },
+    {
+      "id": "E8",
+      "type": "position",
+      "member": "picard",
+      "data": {
+        "stance": "Stelle neu zuschneiden; ohne verantwortliche Prüfkapazität keine neuen Mandate annehmen.",
+        "option_id": "O3",
+        "recommendation": "Hauptweg: Schneiden Sie die Stelle neu zu. Erster Schritt: Schreiben Sie diese Woche die Ausschreibung neu, mit Teilzeit, Remote-Anteil, offener Gehaltsangabe und ausdrücklich auch für Berufseinsteiger, und schalten Sie sie in mindestens einem neuen Kanal. Gleichzeitig legen Sie schriftlich fest, wie viele Sozialrechtsfälle Sie pro Woche selbst verantwortlich abzeichnen können, und nehmen darüber hinaus keine Mandate an. Ein KI-Test hat Nachrang. Wenn überhaupt, dann nur mit abgeschlossenen, anonymisierten Akten und erst nach geprüfter Vertraulichkeit.",
+        "reasoning": "Ich frage zuerst, wer am Ende unterschreibt. In beiden Wegen sind das Sie. Ein KI-Agent nimmt Ihnen keine Verantwortung ab. Er legt Ihnen mehr Entwürfe auf den Tisch, die Sie mit Ihrem Namen decken müssen. Wenn Ihre Prüfzeit schon heute nicht reicht, wird der Grundsatz „jede Akte wird gründlich geprüft“ unter Druck still aufgeweicht, ausgerechnet bei Fristen, die sich nicht nachholen lassen. Ändern lässt sich dagegen die Ausschreibung. Dass sich monatelang niemand meldet, kann an Ihrer Stelle liegen und muss nicht am Markt liegen. Das lässt sich günstig prüfen. Bis dahin sollten Sie eine Obergrenze für Mandate festlegen. Das ist keine Schwäche, sondern ehrliche Führung.",
+        "key_claim": "Eine KI-Vorbereitung erhöht die Zahl der Fälle, die Sie verantwortlich abzeichnen können, kaum, weil Ihre Prüfzeit pro Fall der Engpass bleibt und nicht spürbar sinkt.",
+        "would_change_mind_if": "Ein Test mit etwa zehn bereits erledigten Akten zeigt, dass Ihre Prüfzeit pro Fall mit KI-Entwurf deutlich unter der Zeit für eigene Bearbeitung liegt, etwa bei der Hälfte, und dass Sie dabei alle eingebauten oder bekannten Fehler sicher finden. Ich würde auch umdenken, wenn die neu zugeschnittene Ausschreibung nach einer von Ihnen festgelegten Frist wieder keine einzige ernsthafte Bewerbung bringt.",
+        "confidence": "mittel",
+        "basis": "fiktiv",
+        "basis_note": ""
+      },
+      "step": "pos:picard",
+      "at": "2026-12-05T14:30:18.786Z"
+    },
+    {
+      "id": "E9",
+      "type": "chair",
+      "member": "vorsitz",
+      "data": {
+        "remark": "Drei Mitglieder wollen die Ausschreibung noch diese Woche ändern. Frau Curie will sie unverändert lassen, bis der KI-Test steht, damit sich nicht zwei Dinge gleichzeitig ändern. Zugleich sagt sie voraus, dass sich die Prüfzeit mehr als halbiert. Munger und Picard erwarten das Gegenteil. Die Bürovorsteherin bezweifelt, dass ein Test an abgeschlossenen Akten den wirklichen Engpass überhaupt erfasst.",
+        "next": "turns",
+        "why": "Die Mitglieder empfehlen verschiedene erste Schritte, und zwei Kernaussagen zur Zeitersparnis widersprechen sich direkt. Zu klären ist, ob man die Ausschreibung und den KI-Test wirklich nacheinander machen muss oder ob beides gleichzeitig laufen kann. Außerdem ist offen, ob der vorgeschlagene Test die Arbeit misst, die Ihnen tatsächlich fehlt.",
+        "impact": "mittel",
+        "cruxes": [
+          {
+            "id": "K1",
+            "text": "Was ist der erste Schritt? Die Ausschreibung sofort neu zuschneiden oder sie unverändert lassen, bis der KI-Test ausgewertet ist, damit sich die Wirkungen nicht vermischen?",
+            "between": [
+              "curie",
+              "munger",
+              "picard",
+              "vorsteherin"
+            ],
+            "status": "offen"
+          },
+          {
+            "id": "K2",
+            "text": "Senkt eine KI-Vorbereitung Ihre Prüfzeit pro Fall auf weniger als die Hälfte der bisherigen Bearbeitungszeit, ohne dass Fristen oder tragende Sachverhalte übersehen werden?",
+            "between": [
+              "curie",
+              "munger",
+              "picard"
+            ],
+            "status": "offen"
+          },
+          {
+            "id": "K3",
+            "text": "Liegt der Engpass in der Vorbereitung und Prüfung oder in der Aufnahme, also beim Erfassen von Fristen, bei der Akteneinsicht und beim Nachfordern von Unterlagen? Und misst ein Test an abgeschlossenen Akten dann das Richtige?",
+            "between": [
+              "vorsteherin",
+              "curie"
+            ],
+            "status": "offen"
+          }
+        ],
+        "round": 1,
+        "handled": [],
+        "steelman": ""
+      },
+      "step": "mod:1:8",
+      "at": "2026-12-05T14:30:52.031Z"
+    },
+    {
+      "id": "E10",
+      "type": "turn",
+      "member": "curie",
+      "data": {
+        "move": "revision",
+        "responds_to": "E7",
+        "target_quote": "Ausschreibung diese Woche neu schalten, danach Bewerbungen über festen Zeitraum zählen.",
+        "text": "Ich habe geprüft, wo sich die beiden Wirkungen vermischen würden, und finde kaum eine Stelle. Der Test an abgeschlossenen Akten misst Ihre Prüfzeit pro Fall. Die Ausschreibung misst, wie viele Bewerbungen in einem festen Zeitraum eingehen. Keine der beiden Größen beeinflusst die andere. Vermischen würden sie sich nur an zwei Punkten: wenn mitten im Test eine neu eingestellte Person die Akten prüft statt Sie oder wenn Sie den Erfolg später an den wöchentlich erledigten Fällen im laufenden Betrieb ablesen. Beides lässt sich vermeiden. Sie prüfen alle Testakten selbst und werten beide Versuche getrennt aus. Deshalb nehme ich zurück, dass die Ausschreibung unverändert bleiben soll. Herr Munger hat recht: Ändern Sie sie diese Woche. Ob sich Ihre Prüfzeit halbiert, wissen wir erst nach den zehn Akten.",
+        "stance": "Beides parallel, aber dieselbe Prüferin und getrennte Auswertung.",
+        "position_changed": true,
+        "change_note": "Von „Ausschreibung bleibt während des KI-Tests unverändert“ zu „Ausschreibung sofort ändern, Test parallel“: Beide Versuche messen verschiedene Größen. Vermischen können sie sich nur über die Person, die prüft, oder über Kennzahlen aus dem laufenden Betrieb, und beides lässt sich kontrollieren.",
+        "withdraws": "P3",
+        "basis": "übertragen",
+        "basis_note": "Übertragen wird das Prinzip, Ursachen sauber zu trennen, und die Frage, ob zwei Variablen tatsächlich dieselbe Messgröße beeinflussen.",
+        "question": "Die neue Ausschreibung wirkt auf die Zahl der Bewerbungen. Ihr Test an abgeschlossenen Akten misst die Prüfzeit pro Fall. Wo genau würden sich die beiden Wirkungen vermischen, wenn beides gleichzeitig läuft? Und rechtfertigt das, die Ausschreibung so lange unverändert zu lassen?"
+      },
+      "step": "turn:mod:1:8:0",
+      "at": "2026-12-05T14:31:09.844Z"
+    },
+    {
+      "id": "E11",
+      "type": "user",
+      "member": "user",
+      "data": {
+        "text": "Kontrollieren müsste ich selbst. Dafür habe ich aber höchstens vier Stunden pro Woche.",
+        "to": "rat",
+        "kind": "fakt"
+      },
+      "step": null,
+      "at": "2026-12-05T14:31:10.014Z",
+      "handled": true
+    },
+    {
+      "id": "E12",
+      "type": "turn",
+      "member": "vorsteherin",
+      "data": {
+        "move": "bedingte_zustimmung",
+        "responds_to": "E6",
+        "target_quote": "Pro Fall Prüfzeit, frühere Bearbeitungszeit und Fehler an vorbereiteten Akten messen",
+        "text": "Frau Curie, ungeeignet ist der Test nicht, er setzt nur zu spät an. Nehmen Sie aus jeder der zehn alten Akten nur das, was am ersten Tag auf dem Tisch lag: den Bescheid mit Eingangsstempel und die Unterlagen, die der Mandant mitgebracht hat. Daraus soll die KI drei Dinge liefern: das Fristende samt Berechnungsweg, eine Liste der fehlenden Unterlagen und einen Entwurf für den Antrag auf Akteneinsicht. Zur Gegenprobe dient die spätere Akte: Was wurde damals tatsächlich nachgefordert? Außerdem notieren Sie die Minuten, die trotzdem bei einem Menschen bleiben: Frist eintragen, Antrag abschicken, Mandanten anrufen, Wiedervorlage setzen. Erst diese Minuten zusammen mit Ihrer Prüfzeit gehören neben Ihre frühere Bearbeitungszeit. Fehlt in einem Fall eine Unterlage, die die KI nicht angemahnt hat, zählt das so schwer wie eine falsche Frist.",
+        "stance": "Test brauchbar, wenn er beim Posteingang beginnt, nicht bei fertiger Akte.",
+        "position_changed": false,
+        "change_note": "",
+        "withdraws": "",
+        "basis": "rolle",
+        "basis_note": "",
+        "question": "Frau Curies Test misst nur, wie lange die Prüfung eines vorbereiteten Falls dauert. Sie sehen den Engpass dagegen bei Fristerfassung, Akteneinsicht und Nachforderungen. Wie müsste der Test aufgebaut sein, damit er auch diese Arbeit erfasst? Oder halten Sie ihn für diese Frage grundsätzlich für ungeeignet?"
+      },
+      "step": "turn:mod:1:8:1",
+      "at": "2026-12-05T14:31:25.281Z"
+    },
+    {
+      "id": "E13",
+      "type": "chair",
+      "member": "vorsitz",
+      "data": {
+        "remark": "Sie haben höchstens vier Stunden pro Woche für die Prüfung. Damit stößt Frau Curies Erwartung, die Prüfzeit lasse sich halbieren, an eine feste Grenze: Auch mit halber Prüfzeit passen nur so viele Fälle hinein, wie diese vier Stunden zulassen. Herr Picards Mandatsgrenze bekommt eine Zahl. Die Bürovorsteherin muss sagen, wer die Aufnahmearbeit übernimmt.",
+        "next": "turns",
+        "why": "Sie haben höchstens vier Stunden pro Woche zum Prüfen. Diese Grenze trifft vor allem den Gedanken, eine KI-Vorbereitung könne die Lücke schließen. Ungeklärt ist noch, wie viele Fälle in diese Zeit passen, wer die Aufnahmearbeit übernimmt und was mit den übrigen Mandaten geschieht.",
+        "impact": "mittel",
+        "cruxes": [
+          {
+            "id": "K1",
+            "text": "Sinkt Ihre Prüfzeit pro Fall mit KI-Vorbereitung auf weniger als die Hälfte Ihrer bisherigen Bearbeitungszeit, ohne dass eine Frist oder ein tragender Sachverhalt übersehen wird?",
+            "between": [
+              "curie",
+              "munger",
+              "picard"
+            ],
+            "status": "offen"
+          },
+          {
+            "id": "K2",
+            "text": "Soll die Ausschreibung bis zum Ende des KI-Tests unverändert bleiben, oder ändert man sie sofort und testet parallel?",
+            "between": [
+              "curie",
+              "munger",
+              "picard",
+              "vorsteherin"
+            ],
+            "status": "geklärt"
+          },
+          {
+            "id": "K3",
+            "text": "Erfasst ein Test an fertigen Akten den eigentlichen Engpass, oder muss er beim Posteingang beginnen und die Aufnahmearbeit mitzählen?",
+            "between": [
+              "vorsteherin",
+              "curie"
+            ],
+            "status": "offen"
+          },
+          {
+            "id": "K4",
+            "text": "Können vier Prüfstunden pro Woche zusammen mit KI-Vorbereitung die offene Fallmenge verantwortlich tragen, oder muss der Überhang begrenzt oder abgegeben werden?",
+            "between": [
+              "curie",
+              "picard",
+              "munger",
+              "vorsteherin"
+            ],
+            "status": "offen"
+          }
+        ],
+        "round": 2,
+        "handled": [
+          "E11"
+        ],
+        "steelman": ""
+      },
+      "step": "mod:2:12",
+      "at": "2026-12-05T14:32:04.492Z"
+    },
+    {
+      "id": "E14",
+      "type": "turn",
+      "member": "curie",
+      "data": {
+        "move": "antwort",
+        "responds_to": "E11",
+        "target_quote": "Kontrollieren müsste ich selbst, dafür habe ich höchstens vier Stunden pro Woche.",
+        "text": "Eine Fallzahl kann ich Ihnen noch nicht nennen. Dafür fehlt Ihre bisherige Bearbeitungszeit pro Fall, und die hat niemand gemessen. Rechnen lässt es sich so: 240 Minuten geteilt durch die Prüfzeit plus die Minuten, die pro Fall noch bei Ihnen bleiben. Annahme: Bisher brauchten Sie zwei Stunden pro Fall. Halbiert passen dann höchstens vier Fälle in die Woche, und davon gehen noch Ihre Minuten für Fristen und Anrufe ab. Die KI schließt die Lücke nicht, sobald pro Woche mehr neue Fälle eingehen, als diese Rechnung zulässt. Zählen Sie deshalb vier Wochen lang die Eingänge. Den Vorschlag der Bürovorsteherin übernehme ich ganz: Den Posteingang hätte ich nicht gemessen. Eine Bedingung habe ich: Wenn nur Sie Fristen eintragen, zählen diese Minuten zu den vier Stunden.",
+        "stance": "Entscheidend ist, ob die Fälle in 240 Minuten passen, nicht die Halbierung.",
+        "position_changed": true,
+        "change_note": "Bisher war mein Maßstab, ob sich die Prüfzeit halbiert. Jetzt zählt, wie viele Fälle in 240 Minuten pro Woche passen, verglichen mit den wöchentlichen Eingängen. Der Grund: Seit Ihrem Nachtrag ist die Prüfzeit absolut begrenzt. Außerdem beginnt der Test jetzt beim Posteingang.",
+        "withdraws": "",
+        "basis": "übertragen",
+        "basis_note": "Übertragen wird, eine Behauptung an einer festen Messgröße zu prüfen statt an einem relativen Wert.",
+        "question": "Frau Curie, angenommen, Ihre Halbierung trifft ein: Wie viele Fälle pro Woche passen dann in vier Prüfstunden? Ab welcher Fallzahl würden Sie selbst sagen, dass die KI-Vorbereitung die Lücke nicht schließt? Und übernehmen Sie den Vorschlag der Bürovorsteherin, den Test beim Posteingang zu beginnen?"
+      },
+      "step": "turn:mod:2:12:0",
+      "at": "2026-12-05T14:32:24.562Z"
+    },
+    {
+      "id": "E15",
+      "type": "turn",
+      "member": "vorsteherin",
+      "data": {
+        "move": "antwort",
+        "responds_to": "E11",
+        "target_quote": "Kontrollieren müsste ich selbst, dafür habe ich höchstens vier Stunden pro Woche.",
+        "text": "Den größten Teil kann eine Nicht-Anwältin übernehmen, wenn sie eingewiesen ist und namentlich benannt wird. Nehmen wir den Ablehnungsbescheid vom Montag: Eingang stempeln, Fristende und Vorfrist eintragen, den Antrag auf Akteneinsicht zur Unterschrift vorlegen, den Mandanten wegen der Arztberichte anrufen und eine Wiedervorlage setzen. Das erledigt eine Rechtsanwaltsfachangestellte. Bei Ihnen bleiben nur wenige Minuten: Sie zeichnen die eingetragene Frist ab, sobald Ihnen die Akte vorgelegt wird, und unterschreiben den Antrag. Meine Frage an Sie: Arbeitet heute schon jemand in Ihrem Sekretariat? Wenn nein, hat Frau Curie recht, und all diese Minuten gehen von Ihren vier Stunden ab. Dann wäre eine Fachangestellte in Teilzeit vermutlich der schnellere Hebel als die Anwaltsstelle. Annahme: Eine solche Stelle lässt sich leichter besetzen. Das wäre zu prüfen. Messen Sie im Test die Aufnahmeminuten getrennt von Ihrer Prüfzeit.",
+        "stance": "Aufnahme an benannte Fachangestellte, nur Gegenzeichnung bleibt beim Anwalt.",
+        "position_changed": false,
+        "change_note": "",
+        "withdraws": "",
+        "basis": "rolle",
+        "basis_note": "",
+        "question": "Frau Bürovorsteherin, Fristen eintragen, Akteneinsicht beantragen, Mandanten anrufen: Wer erledigt das, wenn der Fragesteller nur vier Stunden hat und noch niemand eingestellt ist? Zählen diese Minuten zu seinen vier Stunden, oder kann eine Nicht-Anwältin sie übernehmen?"
+      },
+      "step": "turn:mod:2:12:1",
+      "at": "2026-12-05T14:32:42.291Z"
+    },
+    {
+      "id": "E16",
+      "type": "turn",
+      "member": "picard",
+      "data": {
+        "move": "antwort",
+        "responds_to": "E11",
+        "target_quote": "Kontrollieren müsste ich selbst, dafür habe ich höchstens vier Stunden pro Woche.",
+        "text": "Keine Warteliste. Während ein Fall auf der Liste steht, läuft die Widerspruchsfrist weiter, und der Mandant hält sich für betreut. Niemand ist zuständig, aber alle glauben, jemand sei es. Ich empfehle, solche Fälle am selben Tag schriftlich abzulehnen. Im Schreiben steht das Fristende, das Sie aus dem Bescheid errechnet haben, und eine Kooperationskanzlei, die Sie namentlich nennen. Diese Kanzlei vereinbaren Sie, bevor Sie den ersten Fall abgeben, nicht erst im Ernstfall. Frau Bürovorsteherin, bei Ihrer Fachangestellten liegt dann auch die Befugnis, die Annahme zu stoppen. Ihr Auftrag lautet: Ist das Wochenkontingent erreicht, nimmt sie nichts mehr an, auch wenn Sie selbst gerade nicht erreichbar sind. Herr Fragesteller, die Zahl für dieses Kontingent setzen Sie nach Frau Curies Rechnung fest, und zwar schriftlich.",
+        "stance": "Ablehnen mit Fristhinweis und benannter Kooperationskanzlei, keine Warteliste.",
+        "position_changed": false,
+        "change_note": "",
+        "withdraws": "",
+        "basis": "fiktiv",
+        "basis_note": "",
+        "question": "Herr Picard, Ihre Mandatsgrenze hat jetzt eine Zahl: vier Stunden. Was empfehlen Sie für die Fälle, die darüber hinausgehen, bis eine neue Ausschreibung Wirkung zeigt? Ablehnen, an eine Kooperationskanzlei abgeben oder auf eine Warteliste setzen?"
+      },
+      "step": "turn:mod:2:12:2",
+      "at": "2026-12-05T14:32:55.472Z"
+    },
+    {
+      "id": "E17",
+      "type": "chair",
+      "member": "vorsitz",
+      "data": {
+        "remark": "Offen ist nur noch eine Tatsachenfrage. Die Bürovorsteherin hält eine Fachangestellte für den schnelleren Hebel als die Anwaltsstelle, falls Ihr Sekretariat heute nicht besetzt ist. Das hängt allein von Ihrer Antwort ab. Frau Curies Rechnung mit den 240 Minuten und Herrn Picards Grenze für die Annahme von Mandaten widerspricht niemand. Ob die KI Ihnen Zeit spart, kann nur der Test zeigen.",
+        "next": "decide",
+        "why": "Alle empfehlen denselben ersten Schritt: die Ausschreibung neu zuschneiden und parallel den KI-Test am Posteingang durchführen, mit fester Grenze für neue Mandate. Ob die KI Ihnen Zeit spart, klärt der Test an alten Akten besser als jede weitere Debatte. Offen bleibt nur, ob heute schon jemand in Ihrem Sekretariat arbeitet; davon hängt ab, ob zusätzlich eine Fachangestellte gesucht wird, und das kommt als Weiche in den Beschluss.",
+        "impact": "niedrig",
+        "cruxes": [
+          {
+            "id": "K1",
+            "text": "Soll die Ausschreibung während des KI-Tests unverändert bleiben, damit sich die Wirkungen trennen lassen, oder sofort geändert werden?",
+            "between": [
+              "curie",
+              "munger",
+              "picard",
+              "vorsteherin"
+            ],
+            "status": "geklärt"
+          },
+          {
+            "id": "K2",
+            "text": "Senkt die KI-Vorbereitung die Prüfzeit pro Fall so weit, dass die wöchentlichen Eingänge in höchstens 240 Prüfminuten passen?",
+            "between": [
+              "curie",
+              "munger",
+              "picard"
+            ],
+            "status": "offen"
+          },
+          {
+            "id": "K3",
+            "text": "Erfasst ein Test an abgeschlossenen Akten den wirklichen Engpass, oder muss er beim Posteingang beginnen?",
+            "between": [
+              "vorsteherin",
+              "curie"
+            ],
+            "status": "geklärt"
+          },
+          {
+            "id": "K4",
+            "text": "Wer übernimmt die Aufnahmearbeit wie Fristen eintragen, Akteneinsicht beantragen und Unterlagen nachfordern, ohne dass sie die vier Stunden aufzehrt: eine vorhandene oder neu einzustellende Fachangestellte oder der Anwalt selbst?",
+            "between": [
+              "vorsteherin",
+              "curie",
+              "picard"
+            ],
+            "status": "offen"
+          },
+          {
+            "id": "K5",
+            "text": "Was geschieht mit Fällen über dem Wochenkontingent: Warteliste oder Ablehnung am selben Tag mit Fristhinweis?",
+            "between": [
+              "picard"
+            ],
+            "status": "geklärt"
+          }
+        ],
+        "round": 3,
+        "handled": [],
+        "steelman": ""
+      },
+      "step": "mod:3:16",
+      "at": "2026-12-05T14:33:33.052Z"
+    },
+    {
+      "id": "E18",
+      "type": "decision",
+      "member": "vorsitz",
+      "data": {
+        "n": 1,
+        "recommendation": "Schreiben Sie die Anwaltsstelle nächste Woche neu aus, testen Sie die KI an zehn anonymisierten Altakten ab Posteingang, und begrenzen Sie neue Mandate auf Ihre vier Prüfstunden.",
+        "reason": "Alle empfehlen denselben ersten Schritt: die Ausschreibung neu zuschneiden und parallel den KI-Test am Posteingang durchführen, mit fester Grenze für neue Mandate. Ob die KI Ihnen Zeit spart, klärt der Test an alten Akten besser als jede weitere Debatte. Offen bleibt nur, ob heute schon jemand in Ihrem Sekretariat arbeitet; davon hängt ab, ob zusätzlich eine Fachangestellte gesucht wird, und das kommt als Weiche in den Beschluss."
+      },
+      "step": "decision:1",
+      "at": "2026-12-05T14:34:59.460Z"
+    },
+    {
+      "id": "E19",
+      "type": "minority",
+      "member": "vorsteherin",
+      "data": {
+        "text": "Ich trage den Beschluss mit, die Mandatsgrenze und den Test ab Posteingang ausdrücklich. Mein Einwand bleibt aber: Wenn der Ablehnungsbescheid am Montag eingeht, hängt alles daran, wer stempelt, die Frist einträgt, Akteneinsicht beantragt und beim Mandanten die Arztberichte nachfordert. Weder die neue Anwaltsausschreibung noch die KI übernimmt diese Schritte. Ist Ihr Sekretariat nicht besetzt, gehen diese Minuten von Ihren vier Stunden ab, und dann bringt eine eingewiesene, namentlich benannte Fachangestellte in Teilzeit vermutlich mehr als beides zusammen. Ob sich eine solche Stelle leichter besetzen lässt, ist bisher nur eine Annahme. Deshalb sollte man sie parallel ausschreiben und nicht erst, wenn die Anwaltsstelle wieder leer bleibt.",
+        "would_accept_if": "Ich stimme voll zu, sobald eine dieser Bedingungen erfüllt ist: Entweder Sie bestätigen, dass schon heute eine Fachangestellte im Sekretariat arbeitet und die Aufnahme samt Fristenkalender namentlich übernimmt. Oder der Test an den zehn Altakten zeigt, dass die Aufnahmeminuten (Frist eintragen, Antrag abschicken, Mandanten anrufen, Wiedervorlage setzen), getrennt gemessen, zusammen mit Ihrer Prüfzeit so in die 240 Minuten passen, dass die vier Wochen lang gezählten Eingänge abgedeckt sind."
+      },
+      "step": "minority:1",
+      "at": "2026-12-05T14:35:08.132Z"
+    }
+  ],
+  "decision": {
+    "recommendation": "Schreiben Sie die Anwaltsstelle nächste Woche neu aus, testen Sie die KI an zehn anonymisierten Altakten ab Posteingang, und begrenzen Sie neue Mandate auf Ihre vier Prüfstunden.",
+    "decisive": {
+      "text": "Den Ausschlag gab Ihr Nachtrag: Sie haben höchstens vier Stunden pro Woche für die Prüfung. Nach Frau Curies Rechnung bestimmen diese 240 Minuten, geteilt durch die Prüfzeit plus die Minuten, die pro Fall noch bei Ihnen bleiben, wie viele Fälle Sie überhaupt tragen können. Die Bürovorsteherin hat gezeigt, dass die KI die Aufnahmearbeit nicht erledigt, also Fristen eintragen, Akteneinsicht beantragen und Unterlagen nachfordern. Deshalb kann die KI allein die fehlende Arbeitskraft nicht ersetzen.",
+      "sources": [
+        "E11",
+        "E14",
+        "E12",
+        "E15",
+        "E5"
+      ]
+    },
+    "alternative": {
+      "option": "Die KI übernimmt die Rolle der fehlenden Kraft und bereitet alle Fälle vor, Sie prüfen nur noch. Die Ausschreibung bleibt nachrangig oder wird erst nach dem Test geändert, damit sich nicht zwei Dinge gleichzeitig ändern.",
+      "why_not": "Selbst wenn sich Ihre Prüfzeit halbiert, passen unter Frau Curies Beispielannahme von bisher zwei Stunden pro Fall nur etwa vier Fälle in Ihre vier Stunden. Davon gehen noch die Aufnahmeminuten ab. Den Einwand, zwei gleichzeitige Änderungen ließen sich nicht auseinanderhalten, hat Frau Curie selbst zurückgezogen, weil beide Versuche verschiedene Größen messen.",
+      "sources": [
+        "E6",
+        "E10",
+        "E14",
+        "E7",
+        "E8"
+      ]
+    },
+    "open_tradeoff": "Mit der festen Mandatsgrenze lehnen Sie Mandanten ab, auch solche mit berechtigten Ansprüchen und laufenden Fristen. Das kostet Sie Umsatz und möglicherweise Empfehlungen. Dafür vermeiden Sie das Risiko, dass Fälle ohne Zuständigen liegen bleiben und Fristen versäumt werden.",
+    "first_step": "Schalten Sie bis Freitag, 11. Dezember, die neue Ausschreibung: Teilzeit, Remote-Anteil, Gehalt genannt, ausdrücklich auch für Berufseinsteiger, zusätzlich in einem neuen Kanal. Legen Sie außerdem schriftlich ein vorläufiges, vorsichtiges Wochenkontingent fest. Vereinbaren Sie noch vor der ersten Ablehnung eine Kooperationskanzlei mit Namen und Vorgehen bei der Kollisionsprüfung. Klären Sie zugleich die offene Frage: Ist Ihr Sekretariat heute nicht besetzt, schreiben Sie in derselben Woche auch eine Teilzeitstelle für eine Rechtsanwaltsfachangestellte aus. Diese Fachangestellte übernimmt den Fristenkalender und darf die Annahme stoppen.",
+    "defer": [
+      "Echte Mandantendaten in ein KI-Werkzeug geben, bevor Verschwiegenheitsverpflichtung des Anbieters und Datenschutz für Gesundheitsdaten geprüft sind",
+      "Lizenz oder Kauf eines KI-Werkzeugs für den laufenden Betrieb",
+      "Festanstellung oder freie Mitarbeit entscheiden, bevor Bewerbungen vorliegen",
+      "Den Ausbau des Sozialrechts über das Kontingent hinaus"
+    ],
+    "binding_resource": "Ihre eigene anwaltliche Prüf- und Zeichnungszeit: höchstens vier Stunden pro Woche.",
+    "failure_risk": {
+      "text": "Am wahrscheinlichsten scheitert der Plan an Ihren eigenen Stunden. Anonymisieren der Altakten, Test, Fristeneintrag und Anrufe gehen von denselben vier Stunden ab, solange niemand im Sekretariat sitzt, und unter Druck wird das Kontingent dann still aufgeweicht. Dazu kommt: Die Weihnachtswochen verzerren die Zählung der Eingänge und vermutlich auch den Rücklauf auf die Ausschreibung.",
+      "sources": [
+        "E14",
+        "E15",
+        "E8",
+        "E16"
+      ]
+    },
+    "would_change_mind": "Passen im Test bei Ihrer Prüfzeit plus Restminuten mindestens so viele Fälle in 240 Minuten, wie wöchentlich eingehen, und übersieht die KI dabei keine Frist und keine fehlende Unterlage, wird die KI-Vorbereitung zum Hauptweg. Bringt die neue Ausschreibung im vorher festgelegten Zeitraum keine ernsthafte Bewerbung, sind nicht die Stellenbedingungen der Hebel. Dann rücken die Fachangestellte und die Abgabe von Mandaten an die Kooperationskanzlei nach vorn.",
+    "experiment": {
+      "design": "Nehmen Sie zehn abgeschlossene Sozialrechtsakten und anonymisieren Sie sie. Die KI bekommt nur die Unterlagen des ersten Tages, also den Bescheid mit Eingangsstempel und die mitgebrachten Unterlagen, und liefert daraus Fristende samt Berechnung, eine Liste fehlender Unterlagen und einen Entwurf für den Antrag auf Akteneinsicht. Sie messen Ihre Prüfzeit und die Restminuten getrennt und gleichen beides mit der späteren Akte ab. Parallel zählen Sie die wöchentlichen Neueingänge.",
+      "duration": "Etwa vier Arbeitswochen. Die Wochen um Weihnachten und Neujahr zählen nicht mit, die Auswertung liegt also voraussichtlich Ende Januar 2027 vor.",
+      "success_criterion": "Keine falsch berechnete Frist und keine nicht angemahnte Unterlage. Außerdem müssen bei Prüfzeit plus Restminuten mindestens so viele Fälle in 240 Minuten passen, wie im Schnitt pro Woche neu eingehen."
+    },
+    "review": {
+      "when": "Freitag, 29. Januar 2027, mit getrennter Auswertung von Ausschreibung und KI-Test.",
+      "signals": [
+        "Zahl ernsthafter Bewerbungen auf die neue Ausschreibung (und ggf. Fachangestelltenstelle)",
+        "Fehler im Test: falsche Fristen, nicht angemahnte Unterlagen",
+        "Fälle pro 240 Minuten im Verhältnis zu den wöchentlichen Eingängen",
+        "Kontingent eingehalten, Ablehnungen am selben Tag mit Fristhinweis, keine Warteliste"
+      ]
+    },
+    "assumptions": [
+      "Annahme: Sie sind zugelassener Anwalt und im Sozialrecht sicher genug, um Fehler der KI in der Prüfung zu erkennen",
+      "Annahme: Die Stelle lief bisher unverändert als Vollzeitstelle, die neuen Bedingungen sind also tatsächlich neu",
+      "Annahme: Ob das KI-Werkzeug Verschwiegenheit und Datenschutz für Gesundheitsdaten wahrt, ist ungeprüft, deshalb nur sorgfältig anonymisierte Altakten",
+      "Offen: ob Ihr Sekretariat heute besetzt ist, und ob eine Fachangestellte leichter zu finden ist als eine Anwältin"
+    ],
+    "user_input_effect": {
+      "text": "Vor Ihrem Nachtrag galt der Test als Erfolg, wenn sich Ihre Prüfzeit halbiert, und Herrn Picards Mandatsgrenze hatte noch keine Zahl. Mit Ihren vier Stunden zählt jetzt, ob die wöchentlichen Eingänge in 240 Minuten passen. Daraus folgten außerdem die Frage nach Ihrem Sekretariat, der Vorschlag einer Fachangestellten für die Aufnahmearbeit und Herrn Picards Grundsatz, keine Warteliste zu führen.",
+      "sources": [
+        "E11",
+        "E13",
+        "E14",
+        "E15",
+        "E16"
+      ]
+    },
+    "minority_member": "vorsteherin",
+    "minority_gist": "Der Engpass liegt bei der Aufnahmearbeit und nicht bei der Fallvorbereitung, deshalb dürfte eine eingewiesene Fachangestellte mehr bewirken als die Anwaltsstelle oder die KI.",
+    "confidence": "mittel",
+    "reason": "Alle empfehlen denselben ersten Schritt: die Ausschreibung neu zuschneiden und parallel den KI-Test am Posteingang durchführen, mit fester Grenze für neue Mandate. Ob die KI Ihnen Zeit spart, klärt der Test an alten Akten besser als jede weitere Debatte. Offen bleibt nur, ob heute schon jemand in Ihrem Sekretariat arbeitet; davon hängt ab, ob zusätzlich eine Fachangestellte gesucht wird, und das kommt als Weiche in den Beschluss.",
+    "at": "2026-12-05T14:34:59.460Z",
+    "minority": {
+      "member": "vorsteherin",
+      "text": "Ich trage den Beschluss mit, die Mandatsgrenze und den Test ab Posteingang ausdrücklich. Mein Einwand bleibt aber: Wenn der Ablehnungsbescheid am Montag eingeht, hängt alles daran, wer stempelt, die Frist einträgt, Akteneinsicht beantragt und beim Mandanten die Arztberichte nachfordert. Weder die neue Anwaltsausschreibung noch die KI übernimmt diese Schritte. Ist Ihr Sekretariat nicht besetzt, gehen diese Minuten von Ihren vier Stunden ab, und dann bringt eine eingewiesene, namentlich benannte Fachangestellte in Teilzeit vermutlich mehr als beides zusammen. Ob sich eine solche Stelle leichter besetzen lässt, ist bisher nur eine Annahme. Deshalb sollte man sie parallel ausschreiben und nicht erst, wenn die Anwaltsstelle wieder leer bleibt.",
+      "would_accept_if": "Ich stimme voll zu, sobald eine dieser Bedingungen erfüllt ist: Entweder Sie bestätigen, dass schon heute eine Fachangestellte im Sekretariat arbeitet und die Aufnahme samt Fristenkalender namentlich übernimmt. Oder der Test an den zehn Altakten zeigt, dass die Aufnahmeminuten (Frist eintragen, Antrag abschicken, Mandanten anrufen, Wiedervorlage setzen), getrennt gemessen, zusammen mit Ihrer Prüfzeit so in die 240 Minuten passen, dass die vier Wochen lang gezählten Eingänge abgedeckt sind."
+    }
+  },
+  "decisions": [],
+  "journal": {
+    "decided": "",
+    "decidedAt": "",
+    "outcome": "",
+    "outcomeAt": "",
+    "verdict": ""
+  },
+  "provider": {
+    "id": "claude-cli",
+    "label": "Claude Code (lokal angemeldet)",
+    "model": "claude-opus-5-5"
+  },
+  "example": true,
+  "running": false
+}

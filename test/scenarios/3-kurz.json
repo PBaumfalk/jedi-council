@@ -1,0 +1,6 @@
+{
+  "name": "3-kurz",
+  "question": "Wir überlegen, vor die Mandatsannahme entweder ein kurzes Online-Formular oder ein zehnminütiges Telefonat durch eine Mitarbeiterin zu schalten. Beides können wir an einem Tag einrichten und jederzeit wieder ändern, die Kosten sind ähnlich gering. Daten, welche Variante mehr passende Mandate bringt, haben wir keine. Was sollen wir machen?",
+  "members": ["curie", "munger", "vorsteherin"],
+  "timeoutMin": 25
+}
